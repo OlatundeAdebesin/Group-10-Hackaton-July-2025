@@ -178,9 +178,9 @@ export default function SaaSProductList({ query = "", mode = "buyer", sellerOnly
                 <p className="text-sm mt-1 font-semibold text-orange-500">⭐ {p.rating}</p>
 
                 <div className="flex gap-2 mt-3">
-                  {/* <Button className="bg-[#31587c] text-white px-4 py-2 rounded-xl w-full" onClick={() => alert(`Preview: ${p.name}`)}>
+                  <Button className="bg-[#31587c] text-white px-4 py-2 rounded-xl w-full" onClick={() => alert(`Preview: ${p.name}`)}>
                     Preview
-                  </Button> */}
+                  </Button>
                   <Link to="/subs">
                   <Button className="bg-teal-500 text-white px-4 py-2 rounded-xl w-full" >
                     Subscribe
